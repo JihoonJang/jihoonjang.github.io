@@ -1,0 +1,205 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Medium Length Professional CV
+% LaTeX Template
+% Version 2.0 (8/5/13)
+%
+% This template has been downloaded from:
+% http://www.LaTeXTemplates.com
+%
+% Original author:
+% Rishi Shah 
+%
+% Important note:
+% This template requires the resume.cls file to be in the same directory as the
+% .tex file. The resume.cls file provides the resume style used for structuring the
+% document.
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%----------------------------------------------------------------------------------------
+%	PACKAGES AND OTHER DOCUMENT CONFIGURATIONS
+%----------------------------------------------------------------------------------------
+
+\documentclass{resume} % Use the custom resume.cls style
+
+\usepackage{kotex}
+\usepackage[left=0.75in,top=0.6in,right=0.75in,bottom=0.6in]{geometry} % Document margins
+\newcommand{\tab}[1]{\hspace{.2667\textwidth}\rlap{#1}}
+\newcommand{\itab}[1]{\hspace{0em}\rlap{#1}}
+\name{Jihoon Jang} % Your name
+\address{(+82)10-5051-1651 \\ jihoonjang@hanyang.ac.kr} % Your phone number and email
+
+\begin{document}
+
+%----------------------------------------------------------------------------------------
+%	EDUCATION SECTION
+%----------------------------------------------------------------------------------------
+
+% \begin{rSection}{Summary}
+% I received my Ph.D. from the Computer Theory and Application Lab at Seoul National University, advised by Professor Kunsoo Park. My research focuses on designing scalable algorithms with strong theoretical guarantees for large-scale real-world networks, with particular emphasis on cohesive subgraph mining (e.g., $k$-defective cliques and $k$-plexes) and temporal subgraph matching. Recently, I have been broadening my research toward efficient search and indexing techniques for large-scale AI applications, such as nearest neighbor search in vector databases.
+% % I develop worst-case optimal search frameworks and scalable algorithms validated on large real-world graphs.
+% % I obtained my Ph.D. at Computer Theory and Application Lab @ Seoul National University, led by Professor Kunsoo Park. My research focuses on real-world graph data analytics such as cohesive subgraph mining (e.g., $k$-defective cliques and $k$-plexes) and subgraph matching in temporal graphs.
+% % Ph.D. candidate in Computer Science at Seoul National University, specializing in theoretically grounded and practically efficient algorithms for NP-hard graph problems. My research focuses on relaxed clique models such as defective cliques and $k$-plexes, with an emphasis on worst-case optimal search space design and large-scale real-world network analysis. I am particularly interested in bridging algorithmic theory and scalable systems, and recently expanding my work toward core components of modern data-intensive systems, including vector similarity search and retrieval-augmented generation (RAG).
+
+% \end{rSection}
+
+% \textbf{Big Data Analysis, Data Mining, Vector Databases}
+% \textbf{Big Data Analysis} \\
+% {\small --- Developed scalable algorithms for massive real-world networks.}
+I am a postdoctoral researcher in the Department of Data Science at Hanyang University, working with Professor Hyunjoon Kim. I received my Ph.D. in Computer Science and Engineering from Seoul National University, advised by Professor Kunsoo Park. My research broadly lies in big data analysis and data mining, with a particular emphasis on efficient algorithms for analyzing large-scale network data.
+
+\begin{rSection}{Research Interests}
+
+\textbf{Large-Scale Graph Analytics} \\
+{\small Cohesive subgraph mining (e.g., clique, $k$-defective clique, and $k$-plex), subgraph matching, and scalable algorithms for massive real-world networks.}
+
+\textbf{Vector Databases} \\
+{\small Efficient indexing and search techniques for high-dimensional data to support large-scale AI applications.}
+
+\end{rSection}
+
+
+
+\begin{rSection}{Appointments}
+
+{\bf Hanyang University, South Korea} \hfill {\em Apr. 2026 -- Present} \\
+Postdoctoral Researcher, Department of Data Science
+
+\end{rSection}
+
+\begin{rSection}{Education}
+
+{\bf Seoul National University, South Korea} \hfill {\em Aug. 2020 -- Feb. 2026} \\
+Ph.D. in Computer Science and Engineering \\
+Advisor: Professor Kunsoo Park \\
+(Dissertation: Efficient Enumeration and Search of Relaxed Cliques) \\
+Overall GPA: 4.1/4.3
+
+{\bf Sogang University, South Korea} \hfill {\em Feb. 2016 -- Aug. 2020} \\
+B.S. in Computer Science and Engineering \\
+Overall GPA: 3.92/4.3 (\emph{Summa Cum Laude})
+
+\end{rSection}
+
+% \begin{rSection}{Research Interest}
+%     My research focuses on developing theoretically grounded and practically efficient algorithms for large-scale real-world data, including knowledge graphs, social networks, and network traffics. \\
+%     My recent interests have extended to designing practical solutions for core components of modern AI systems, such as retrieval-augmented generation (RAG) and vector database.
+% \end{rSection}
+
+\begin{rSection}{Publications}
+
+\textbf{J. Jang}, Y. Nam, K. Park, and H. Kim. 
+``Efficient Defective Clique Enumeration and Search with Worst-Case Optimal Search Space.''  
+\emph{ACM SIGMOD 2026}. 
+% \\ 
+% {\small --- Developed the first worst-case optimal framework for defective clique enumeration and search, achieving orders-of-magnitude performance improvements on massive real-world networks.}
+
+
+Y. Nam, \textbf{J. Jang}, K. Park, J. C. Na, and H. Kim. 
+``CREST: Approximate $k$-Clique Counting in Real-World Networks via Refinement of Star-Based Sample Space.'' 
+\emph{VLDB 2026} (to appear). 
+% \\ 
+% {\small --- Developed a novel .}
+
+Y. Nam, \textbf{J. Jang}, K. Park, J. Yang, and C. Long. 
+``DIST: Efficient $k$-Clique Listing via Induced Subgraph Trie.''  
+\emph{The VLDB Journal, 2026}. 
+% \\
+% {\small --- Proposed DIST (Dense Induced Subgraph Trie), a novel data structure that stores cliques to avoid redundant search space exploration in $k$-clique listing.}
+
+S. Min, \textbf{J. Jang}, K. Park, D. Giammarresi, G. F. Italiano, and W.-S. Han.  
+``Time-Constrained Continuous Subgraph Matching using Temporal Information for Filtering and Backtracking.''  
+\emph{IEEE ICDE 2024}. 
+% \\
+% {\small --- Developed a temporal-aware filtering and backtracking framework that significantly reduces search space for time-constrained continuous subgraph matching.}
+
+\textbf{J. Jang}, Y. Nam, K. Park, J. C. Na, and H. Kim. 
+``Fast and Scalable Maximal $k$-Plex Enumeration in Large Real-World Networks.'' 
+(In preparation)
+
+\end{rSection}
+
+\newpage
+
+\begin{rSection}{Projects}
+{\bf Framework of Practical Algorithms for NP-hard Graph Problems}  \hfill{\em Aug. 2020 -- Dec. 2025} \\
+{\small --- Developed scalable and practical algorithms for big data graphs.} \\
+{\small --- Outperformed state-of-the-art algorithms by up to several orders of magnitude.} \\
+{\small --- 2022 Best Achievement in the Information and Electronics Sector, National R\&D Program (MSIT)}
+% {\small --- Selected as one of the 100 Best National R\&D Achievements (2022) and received the Best Achievement Award in the Information \& Electronics Sector, Ministry of Science and ICT (MSIT).}
+% \begin{itemize}
+%     \item Aims to develop \emph{practical algorithms for NP-hard problems on big data graphs}
+%     \item 
+% \end{itemize}
+% This project aims to develop \emph{practical algorithms for NP-hard problems on big data graphs}, where efficient solutions are computationally challenging yet critically important for real-world applications.
+% The project is supported by the Institute of Information \& Communications Technology Planning \& Evaluation (IITP).
+
+\end{rSection}
+
+\begin{rSection}{Talks and Presentations}
+
+\textbf{Conference Presentation at SIGMOD 2026}, Bengaluru, India \hfill {\em June 2026} \\
+``Efficient Defective Clique Enumeration and Search with Worst-Case Optimal Search Space.''
+
+\textbf{Conference Presentation at ICDE 2024}, Utrecht, The Netherlands \hfill {\em May 2024} \\
+``Time-Constrained Continuous Subgraph Matching using Temporal Information for Filtering and Backtracking.''
+
+\textbf{Invited Top-Conference Presentation at KCC 2024}, ICC Jeju \hfill {\em June 2024} \\
+``Time-Constrained Continuous Subgraph Matching using Temporal Information for Filtering and Backtracking.''
+
+
+\textbf{Workshop Presentation at WAAC 2024}, Sungshin Women's University \hfill {\em Aug. 2024} \\
+``Dynamic Subgraph Matching with Time Constraints.''
+
+
+\end{rSection}
+
+
+% \newpage
+
+\begin{rSection}{Teaching Experience}
+
+\textbf{Teaching Assistant}, Seoul National University \\
+{\small --- Theory of Computation \hfill {\em Spring 2025}} \\
+{\small --- Automata Theory \hfill {\em Fall 2022, Fall 2023, Fall 2024}} \\
+{\small --- Algorithms \hfill {\em Spring 2021}}
+    
+\end{rSection}
+
+\begin{rSection}{Honors}
+
+\textbf{Merit-based scholarship}, Seoul National University \hfill {\em Aug. 2021}
+
+\textbf{Honors Scholarship (Academic Excellence)}, Sogang University \hfill {\em Feb. 2016}
+    
+\end{rSection}
+
+
+
+
+
+% \begin{rSection}{Projects}
+% {\bf Framework of Practical Algorithms for NP-hard Graph Problems} (IITP) \\
+% This project aims to develop \emph{practical algorithms for NP-hard problems on big data graphs}, where efficient solutions are computationally challenging yet critically important for real-world applications.
+% % The project is supported by the Institute of Information \& Communications Technology Planning \& Evaluation (IITP).
+
+% \end{rSection}
+
+%----------------------------------------------------------------------------------------
+%	TECHNICAL STRENGTHS SECTION
+%----------------------------------------------------------------------------------------
+
+% \begin{rSection}{Technical Strengths}
+
+% \begin{tabular}{ @{} >{\bfseries}l @{\hspace{6ex}} l }
+% Language \ & C++, Python, Java \\
+% Data Analysis \ & NumPy, Pandas, Matplotlib, Seaborn \\
+% Machine Learning Libraries \ & Tensorflow, Keras \\
+% Web Technologies \ & HTML, CSS, Jquery, Bootstrap \\
+% Web Tools \ & Git, Github \\
+% \end{tabular}
+
+% \end{rSection}
+
+
+\end{document}
